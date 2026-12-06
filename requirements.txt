@@ -1,0 +1,4 @@
+# The harness and demo run on the standard library alone.
+# Only needed if you wire in a live LLM responder of your own:
+openai>=1.30
+python-dotenv>=1.0
